@@ -44,5 +44,20 @@ Result:
    </span>
 </span>
 ```
+
 ### Square-bracketed commands
 
+#### Map button
+Source: `[map=hitower.are]`
+
+Result: `<a class="btn btn-sm btn-outline-info btn-orange" href="https://dreamland.rocks/maps/hitower.html" target=_blank>открыть карту</a>`
+
+#### Read extra-description: знак (sign)
+Source: `[read=sign знак,see=sign]`
+
+Result: `<span class="manip-cmd manip-ed" data-action="read 'sign знак'">sign</span>`
+
+#### Command
+Source: `[cmd=quest $1,see=13,nonce=r4U78eAa]`
+
+Result: `<span class="manip-cmd manip-ed" data-action="quest 13" data-echo="квест 13">13</span>`
