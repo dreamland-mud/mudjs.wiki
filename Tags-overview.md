@@ -3,7 +3,7 @@
 ### HTML-like tags
 
 #### Color tags: {W, {r, {x
-Source: `<c c='fgbg'>ярко-зеленое сообщение</c>`
+Source: `{Iw<c c='fgbg'>{Ixярко-зеленое сообщение{Iw</c>{Ix`
 
 Result: `<span class='fgbg'>ярко-зеленое сообщение</span>`
 
@@ -30,7 +30,7 @@ Source: `<hg>defensive</hg>`
 Result: `<span class="manip-cmd" data-action="glist defensive" data-echo="группаумен defensive">defensive</span>`
 
 #### Item drop-down menu
-Source: `<m c='бросить $, надеть $' l='чинить $' id='5573732900'>хитрость лаеркаи</m>`
+Source: `{Iw<m c='бросить $, надеть $' l='чинить $' id='5573732900'>{Ixхитрость лаеркаи{Iw</m>{Ix`
 
 Result: 
 ```html
