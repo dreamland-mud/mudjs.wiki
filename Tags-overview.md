@@ -53,9 +53,9 @@ Source: `[map=hitower.are]`
 Result: `<a class="btn btn-sm btn-outline-info btn-orange" href="https://dreamland.rocks/maps/hitower.html" target=_blank>открыть карту</a>`
 
 #### Read extra-description: знак (sign)
-Source: `[read=sign знак,see=sign]`
+Source: `{Iw[read=sign знак,see=sign]{Ix{IW(sign){Ix`
 
-Result: `<span class="manip-cmd manip-ed" data-action="read 'sign знак'">sign</span>`
+Result: `(<span class="manip-cmd manip-ed" data-action="read 'sign знак'">sign</span>)`
 
 #### Command
 Source: `[cmd=quest $1,see=13,nonce=r4U78eAa]`
