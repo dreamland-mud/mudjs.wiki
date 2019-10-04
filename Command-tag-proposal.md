@@ -33,3 +33,9 @@ Result:
 ```html
 <span class="manip-cmd manip-ed" data-action="quest 13" data-echo="квест 13">13</span>
 ```
+
+C++ usage example: same as above. 
+```cpp
+string lineFormat = "[" + web_cmd(ch, "cs web $1", "%5d") + "] ... \r\n";
+buf << dlprintf(lineFormat.c_str(), id, ...) << endl;
+```
