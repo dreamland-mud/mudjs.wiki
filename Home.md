@@ -4,3 +4,4 @@ This is a collection of drafts.
 
 
 * [[Tags overview]]
+* [[Command tag proposal]]
