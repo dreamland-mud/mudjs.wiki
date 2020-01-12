@@ -13,7 +13,7 @@ Prompt example with comments. This prompt is accessible from the "cog" (aka `set
     "y": 670
   },
   "det": {                // Detection affects
-    "a": "riw"            // current ('detect invis', 'infravision', 'improved detect')
+    "a": "riw"            // current ('detect invis', 'infravision', 'imp detect')
   },
   "enh": {                // Enhancement affects
     "a": "b"              // current ('bless')
@@ -35,10 +35,12 @@ Prompt example with comments. This prompt is accessible from the "cog" (aka `set
     },
     "ln": "Ruffina",      // Leader name
     "pc": [               // list of players in the group
-      { "health": 100, "hit": 3000, "hit_clr": "6", "level": 100, "max_hit": 3000, "sees": "Tahi", "tnl": 999 }
+      { "health": 100, "hit": 3000, "hit_clr": "6", "level": 100, 
+        "max_hit": 3000, "sees": "Tahi", "tnl": 999 }
     ],
     "npc": [              // list of mobs in the group
-      { "health": 100, "hit": 739, "hit_clr": "6", "level": 28, "max_hit": 739, "sees": "лошадь", "tnl": "" }
+      { "health": 100, "hit": 739, "hit_clr": "6", "level": 28, 
+        "max_hit": 739, "sees": "лошадь", "tnl": "" }
     ]
   },
   "hit": 59058,           // current health
@@ -69,8 +71,8 @@ Prompt example with comments. This prompt is accessible from the "cog" (aka `set
     "a": "SAsa"      // current ('sanctuary', 'armor', 'enh armor', 'shield')
   },
   "q": {             // Questor quest
-    "i": "Вылечить гигантскую саранчу из Бездна (Армагеддон).",     // short 'quest info'
-    "t": 19                                                         // time remaining
+    "i": "Вылечить гигантскую саранчу из Бездна (Армагеддон).",  // short 'quest info'
+    "t": 19                                                      // time remaining
   },  "room": "Храмовая площадь", // Current room name
   "time": {                       // Curren time
     "h": 7,                       // hour of the day
