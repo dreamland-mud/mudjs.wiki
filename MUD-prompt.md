@@ -49,9 +49,9 @@ Prompt example with comments. This prompt is accessible from the "cog" (aka `set
     "z": "s"              // will disappear soon ('slow')
   },
   "mana": 65969,          // current mana
-  "max_hit": 59058,       // max hit/mana/move
-  "max_mana": 65969,
-  "max_move": 18080,
+  "max_hit": 59058,       // max health
+  "max_mana": 65969,      // max mana
+  "max_move": 18080,      // max move
   "move": 18080,          // current move
   "p1": {                 // parameters
     "cs": [               // current stats (str, int, wis, dex, con, cha)
@@ -61,7 +61,7 @@ Prompt example with comments. This prompt is accessible from the "cog" (aka `set
       "19",      "20",      "12",      "23",      "19",      "10"
     ]
   },
-  "p2": {            // parameters
+  "p2": {            // more parameters
     "a": "-315",     // armor class
     "d": "78",       // damroll
     "h": "65",       // hitroll
@@ -73,8 +73,9 @@ Prompt example with comments. This prompt is accessible from the "cog" (aka `set
   "q": {             // Questor quest
     "i": "Вылечить гигантскую саранчу из Бездна (Армагеддон).",  // short 'quest info'
     "t": 19                                                      // time remaining
-  },  "room": "Храмовая площадь", // Current room name
-  "time": {                       // Curren time
+  },  
+  "room": "Храмовая площадь",     // Current room name
+  "time": {                       // Current time
     "h": 7,                       // hour of the day
     "l": "сумерки",               // sunlight: night, dusk etc
     "tod": "вечера"               // time of day: evening, morning
