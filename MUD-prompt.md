@@ -24,17 +24,17 @@ Prompt example with comments. This prompt is accessible from the "cog" (aka `set
     "l": "e"              // 'config ruexits': e or r
   }, 
   "group": {              // Player group.
-    "leader": {           // leader fields
-      "health": 100,      // health percentage
-      "hit": 59058,
+    "leader": {           // leader fields (same for all other pc/npc below)
+      "health": 100,      // this group member's health percentage
+      "hit": 59058,       // their current health
       "hit_clr": "6",     // health color
-      "level": 100,
-      "max_hit": 59058,
-      "sees": "Ruffina",
-      "tnl": 129062
+      "level": 100,       // their level
+      "max_hit": 59058,   // their max health
+      "sees": "Ruffina",  // their name as you see it
+      "tnl": 129062       // their exp to next level
     },
     "ln": "Ruffina",      // Leader name
-    "pc": [               // list of players in the group
+    "pc": [               // list of other players in the group
       { "health": 100, "hit": 3000, "hit_clr": "6", "level": 100, 
         "max_hit": 3000, "sees": "Tahi", "tnl": 999 }
     ],
