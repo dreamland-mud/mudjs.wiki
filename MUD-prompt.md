@@ -65,7 +65,9 @@ Prompt example with comments. This prompt is accessible from the "cog" (aka `set
     "a": "-315",     // armor class
     "d": "78",       // damroll
     "h": "65",       // hitroll
-    "s": "-23"       // saves vs spell
+    "s": "-23",      // saves vs spell
+    "pos": "stand",  // position (stand, sit, rest, sleep, fight, stun, incap, mort, dead)
+    "posf": "",      // position flags ('fly_down')
   },
   "pro": {           // Protective affects
     "a": "SAsa"      // current ('sanctuary', 'armor', 'enh armor', 'shield')
