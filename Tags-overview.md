@@ -29,6 +29,11 @@ Source: `<hg>defensive</hg>`
 
 Result: `<span class="manip-cmd" data-action="glist defensive" data-echo="группаумен defensive">defensive</span>`
 
+#### Show a speedwalk: {hs ... {hx
+Source: `<hs>6e10nd</hs>`
+
+Result: `<span class="manip-cmd" data-action="run 6e10nd" data-echo="бежать 6e10nd">6e10nd</span>`
+
 #### Item drop-down menu
 Source: `{Iw<m c='бросить $, надеть $' l='чинить $' id='5573732900'>{Ixхитрость лаеркаи{Iw</m>{Ix`
 
