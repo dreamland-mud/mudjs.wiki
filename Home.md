@@ -1,7 +1,7 @@
-Welcome to the mudjs wiki!
+The web client documentation moved to the main DreamLand wiki:
 
-* [MUD prompt field descriptions](https://github.com/dreamland-mud/mudjs/wiki/MUD-prompt)
+- [Clients](https://github.com/dreamland-mud/dreamland_code/wiki/Clients): web client, Mudlet, telnet, screen readers
+- [Client-Web-Development](https://github.com/dreamland-mud/dreamland_code/wiki/Client-Web-Development): build, branches, deploy
+- [Client-Web-Protocol](https://github.com/dreamland-mud/dreamland_code/wiki/Client-Web-Protocol): WebSocket events, prompt fields, command and menu tags
 
-* [[Tags overview]]
-
-* [[Command tag proposal]]
+The old pages of this wiki are archived in [dreamland_code/docs/archive/wiki-ru/mudjs.wiki](https://github.com/dreamland-mud/dreamland_code/tree/master/docs/archive/wiki-ru/mudjs.wiki) and under the tag `ru-archive-2026-11` of this wiki.
